@@ -1,9 +1,10 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:clima/utilities/constants.dart';
 import 'package:clima/services/weather.dart';
 import 'city_screen.dart';
 
 class LocationScreen extends StatefulWidget {
+  // ignore: prefer_typing_uninitialized_variables
   final locationWeather;
   const LocationScreen({super.key, this.locationWeather});
 

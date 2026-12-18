@@ -1,6 +1,4 @@
-import 'dart:convert';
-import 'package:flutter/material.dart';
-import 'package:http/http.dart' as http;
+import 'package:material_ui/material_ui.dart';
 import '../screens/location_screen.dart';
 import 'package:flutter_spinkit/flutter_spinkit.dart';
 import '../services/weather.dart';
@@ -22,8 +20,8 @@ class _LoadingScreenState extends State<LoadingScreen> {
 
   void getLocationData() async {
     var weatherData = await WeatherModel().getLocationWeather();
-    Navigator.push(
-      context,
+    // ignore: use_build_context_synchronously
+    Navigator.of(context).push(
       MaterialPageRoute(
         builder: (context) => LocationScreen(locationWeather: weatherData),
       ),

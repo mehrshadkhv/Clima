@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 const kTempTextStyle = TextStyle(fontFamily: 'Spartan MB', fontSize: 100.0);
 

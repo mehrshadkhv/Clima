@@ -13,6 +13,7 @@ class NetworkHelper {
       var decodedData = jsonDecode(data);
       return decodedData;
     } else {
+      // ignore: avoid_print
       print(response.statusCode);
     }
   }
