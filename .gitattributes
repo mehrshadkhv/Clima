@@ -16,3 +16,15 @@
 *.xc* linguist-detectable=false
 Podfile linguist-detectable=false
 CMakeLists.txt linguist-detectable=false
+
+# Exclude Flutter platform scaffolding from GitHub language statistics.
+android/** linguist-vendored=true
+ios/** linguist-vendored=true
+web/** linguist-vendored=true
+linux/** linguist-vendored=true
+macos/** linguist-vendored=true
+windows/** linguist-vendored=true
+
+# Generated Dart files are not handwritten application code.
+*.g.dart linguist-generated=true
+*.freezed.dart linguist-generated=true
